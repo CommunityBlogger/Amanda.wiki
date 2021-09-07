@@ -1,0 +1,1 @@
+Then This Kite Diamond Ring Is One Of The Best Options For You. This Design Is A Totally Different Design Than Other Fancy Diamond Rings. Center Stone Carat Weight Is 0.40 And Side Stone Carat Weight Is 0.30. Ring Made With The 14k Rose Gold. https://www.gemonediamond.com/0-70ct-kite-diamond-ring/
